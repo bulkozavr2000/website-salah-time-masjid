@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#059669" />
+  <title>Время молитв — Мечети Ташкента</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <h1 class="header__title">Время молитв</h1>
+      <p class="header__subtitle">Мечети Ташкента</p>
+    </div>
+  </header>
+
+  <main class="container main">
+    <section class="status" aria-live="polite">
+      <div class="status__date" id="today-date">—</div>
+      <div class="status__city">г. Ташкент</div>
+    </section>
+
+    <section class="prayers" aria-label="Время молитв на сегодня">
+      <ul class="prayers__list" id="prayers-list">
+        <li class="prayer prayer--skeleton" aria-hidden="true"></li>
+        <li class="prayer prayer--skeleton" aria-hidden="true"></li>
+        <li class="prayer prayer--skeleton" aria-hidden="true"></li>
+        <li class="prayer prayer--skeleton" aria-hidden="true"></li>
+        <li class="prayer prayer--skeleton" aria-hidden="true"></li>
+      </ul>
+      <p class="prayers__error" id="prayers-error" hidden>
+        Не удалось загрузить время молитв. Проверьте подключение и обновите страницу.
+      </p>
+    </section>
+
+    <section class="next" id="next-prayer" hidden>
+      <div class="next__label">Следующая молитва</div>
+      <div class="next__name" id="next-name">—</div>
+      <div class="next__countdown" id="next-countdown">—</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Данные предоставлены <a href="https://aladhan.com/prayer-times-api" target="_blank" rel="noopener">Aladhan API</a></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
